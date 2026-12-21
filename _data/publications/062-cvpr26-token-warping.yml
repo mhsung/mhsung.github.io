@@ -17,3 +17,6 @@ venue: CVPR 2026
 project: https://token-warping-mllm.github.io/
 arXiv: https://arxiv.org/abs/2604.02870
 code: https://github.com/KAIST-Visual-AI-Group/Token-Warping-MLLM
+recognitions:
+    - event: CVPR 2026 3D-LLM/VLA Workshop
+      note: Poster

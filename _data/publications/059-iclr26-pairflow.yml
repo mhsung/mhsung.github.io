@@ -15,3 +15,8 @@ venue: ICLR 2026
 project: https://pair-flow.github.io/
 arXiv: https://arxiv.org/abs/2512.20063
 code: https://github.com/KAIST-Visual-AI-Group/PairFlow
+recognitions:
+    - event: Qualcomm Innovation Fellowship Korea 2026
+      note: Finalist
+    - event: ICLR 2026 DeLTa Workshop
+      note: Poster

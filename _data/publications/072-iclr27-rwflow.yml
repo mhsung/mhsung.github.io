@@ -1,0 +1,11 @@
+key: rwflow
+title: "RW-Flow: One-Step Generation on Compact Manifolds via Wasserstein Gradient Flows"
+authors:
+    - name: Ualibyek Nurgulan
+    - name: Seungwoo Yoo
+      link: https://dvelopery0115.github.io/
+    - name: Prin Phunyaphibarn
+      link: https://prinphunya.github.io/
+    - name: Minhyuk Sung
+venue: ICLR 2027
+arXiv: https://arxiv.org/abs/2609.39271

@@ -11,3 +11,6 @@ authors:
 venue: AISTATS 2026
 arXiv: https://arxiv.org/abs/2510.17991
 code: https://github.com/amazon-science/TransitionFlowMatching
+recognitions:
+    - event: ICLR 2026 DeLTa Workshop
+      note: Poster

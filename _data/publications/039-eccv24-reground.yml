@@ -8,3 +8,6 @@ venue: ECCV 2024
 project: https://re-ground.github.io/
 arXiv: https://arxiv.org/abs/2403.13589
 pdf: https://re-ground.github.io/static/reground_paper.pdf
+recognitions:
+    - event: ECCV 2024 Workshop on Unlearning and Model Editing
+      note: Oral

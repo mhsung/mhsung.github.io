@@ -14,3 +14,6 @@ project: https://as-plausible-as-possible.github.io
 arXiv: https://arxiv.org/abs/2311.16739
 pdf: https://as-plausible-as-possible.github.io/static/APAP.pdf
 code: https://github.com/KAIST-Visual-AI-Group/APAP
+recognitions:
+    - event: CVPR 2024 AI4CC Workshop
+      note: Poster

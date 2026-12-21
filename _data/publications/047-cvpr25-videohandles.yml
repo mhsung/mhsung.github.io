@@ -14,3 +14,6 @@ venue: CVPR 2025
 project: https://videohandles.github.io/
 arXiv: https://arxiv.org/abs/2503.01107
 pdf: https://videohandles.github.io/static/assets/videohandles.pdf
+recognitions:
+    - event: CVPR 2025 4DV, GMCV, and SyntaGen Workshops
+      note: Accepted

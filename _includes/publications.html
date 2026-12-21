@@ -1,7 +1,7 @@
 {% assign publications = site.data.publications | sort %}
 {% assign my_name = site.data.data.sidebar.name %}
 {% assign my_name_legacy = site.data.data.sidebar.name_legacy %}
-<section class="section publications-section">
+<section id="publications" class="section publications-section">
 
     <h2 class="section-title">
         Publications
@@ -64,6 +64,15 @@
                         <b>({{ paper.publication_note }})</b>
                     {% endif %}
                     <br>
+
+                    {% for recognition in paper.recognitions %}
+                        {{ recognition.event }}
+                        {% assign note = recognition.note %}
+                        {% if note contains 'Award' or note contains 'Oral' or note == 'Winner' or note == 'Finalist' or note == 'Spotlight' or note == 'Highlight' %}
+                            <b>({{ note }})</b>
+                        {% endif %}
+                        <br>
+                    {% endfor %}
 
                     {% if paper.project_exist %}
                         <a href="{{ site.baseurl }}/publications/{{ paper.key }}" target=_blank>Project</a>&ensp;

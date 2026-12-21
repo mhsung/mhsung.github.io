@@ -16,3 +16,6 @@ venue: NeurIPS 2026
 project: https://cdm-smc.github.io/
 arXiv: https://arxiv.org/abs/2605.23346
 code: https://github.com/KAIST-Visual-AI-Group/CDM
+recognitions:
+    - event: ICML 2026 SPIGM Workshop
+      note: Accepted

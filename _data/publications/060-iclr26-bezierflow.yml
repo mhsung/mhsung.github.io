@@ -13,3 +13,6 @@ venue: ICLR 2026
 arXiv: https://arxiv.org/abs/2512.13255
 project: https://bezierflow.github.io/
 code: https://github.com/KAIST-Visual-AI-Group/BezierFlow
+recognitions:
+    - event: ICLR 2026 DeLTa Workshop
+      note: Poster

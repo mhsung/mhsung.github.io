@@ -1,0 +1,13 @@
+key: csmc
+title: "Clean-Sample Markov Chain for Reward-Guided Discrete Diffusion Sampling"
+authors:
+    - name: Prin Phunyaphibarn
+      link: https://prinphunya.github.io/
+    - name: Minhyuk Sung
+venue: ICLR 2027
+recognitions:
+    - event: ICLR 2026 Gen² Workshop
+      note: Oral, Best Paper Award
+    - event: ICLR 2026 DeLTa and ReALM-GEN Workshops
+      note: Poster
+arXiv: https://arxiv.org/abs/2602.09424

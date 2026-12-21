@@ -17,3 +17,10 @@ project: https://apc-vlm.github.io/
 arXiv: https://arxiv.org/abs/2504.17207
 pdf: https://apc-vlm.github.io/static/Perspective_Aware_Reasoning_Preprint.pdf
 code: https://github.com/KAIST-Visual-AI-Group/APC-VLM
+recognitions:
+    - event: Qualcomm Innovation Fellowship Korea 2025
+      note: Winner
+    - event: CoRL 2025 H2R Workshop
+      note: Presented
+    - event: ICCV 2025 SP4V and MMRAgI Workshops
+      note: Accepted

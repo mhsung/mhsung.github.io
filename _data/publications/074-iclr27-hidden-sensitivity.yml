@@ -1,0 +1,14 @@
+key: hidden-sensitivity
+title: "Hidden Sensitivity in Spatial Reasoning Benchmarks: Diagnosis and Factor-Balanced Evaluation"
+authors:
+    - name: Phillip Y. Lee
+      link: https://phillipinseoul.github.io/
+    - name: Jin Yoo
+    - name: Minseo Kim
+    - name: Leonidas Guibas
+      link: https://geometry.stanford.edu/?member=guibas
+    - name: Minhyuk Sung
+venue: ICLR 2027
+recognitions:
+    - event: ICML 2026 CTB Workshop
+      note: Earlier version

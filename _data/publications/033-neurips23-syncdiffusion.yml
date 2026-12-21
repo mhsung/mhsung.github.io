@@ -12,3 +12,10 @@ arXiv: https://arxiv.org/abs/2306.05178
 pdf: https://syncdiffusion.github.io/static/syncdiffusion_pdf.pdf
 code: https://github.com/KAIST-Geometric-AI-Group/SyncDiffusion
 hugging_face: https://huggingface.co/spaces/KAIST-Visual-AI-Group/syncdiffusion-demo
+recognitions:
+    - event: NeurIPS 2023 Workshop on Machine Learning for Creativity and Design
+      note: Oral
+    - event: KAIST's Research Highlights of 2023
+      note: Featured
+    - event: NeurIPS 2023 Workshop on Diffusion Models
+      note: Presented

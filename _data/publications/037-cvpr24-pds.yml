@@ -12,3 +12,8 @@ arXiv: https://arxiv.org/abs/2311.13831
 pdf: https://posterior-distillation-sampling.github.io/static/assets/pds.pdf
 code: https://github.com/KAIST-Visual-AI-Group/PDS
 hugging_face: https://huggingface.co/KAIST-Visual-AI-Lab
+recognitions:
+    - event: 2024 Samsung Electronics DS–KAIST R&D Exchange Meeting
+      note: Best Paper Award
+    - event: CVPR 2024 3DMV, M3DS, AI4CC, AI3DG, CVEU, and GCV Workshops
+      note: Presented

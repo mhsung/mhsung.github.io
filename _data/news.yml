@@ -1,9 +1,35 @@
 news:
+    - title: "Six of our papers have been accepted to ICLR 2027. Congratulations to all the authors!"
+      time: Dec 2026
+      link: "#publications"
+    - title: "I gave an invited talk on latent diffusion for any-to-any multimodal generation at the DiffuLM Workshop at NeurIPS 2026."
+      time: Dec 2026
+      link: https://7amin.github.io/diffulm-neurips2026/
+    - title: "BeNTo is coming to ICLR 2027! We will co-organize the workshop on diffusion and flow models for discrete data."
+      time: Dec 2026
+    - title: "I gave four workshop talks at SIGGRAPH Asia 2026 on multimodal generation, visual retrieval heads, and inference-time scaling for diffusion models."
+      time: Dec 2026
+    - title: "Mingue and Jisung presented PairFlow as finalists in the 2026 Qualcomm Innovation Fellowship Korea."
+      time: Nov 2026
+      link: https://pair-flow.github.io/
+    - title: "Juil successfully defended his Ph.D. dissertation. Congratulations, Juil!"
+      time: Nov 2026
+    - title: "I gave an invited talk on educating AI natives at the KOREATECH AI Convergence Forum."
+      time: Nov 2026
     - title: "Serving as a co-chair of the SGP 2027 Graduate School."
       time: Nov 2026
+    - title: "I gave a guest lecture on metaverse computing at Kookmin University."
+      time: Oct 2026
+    - title: "Jisung’s NoiseTilt won the Outstanding Paper Award at the LoViF Workshop at ECCV 2026!"
+      time: Oct 2026
+      link: https://lovif-eccv2026-workshop.github.io/assets/certificates/noisetilt-outstanding-paper.pdf
     - title: "I gave a talk at Google DeepMind, École Polytechnique, and Sungkyunkwan University titled \"Beyond Language-Centered Multimodality: Unified Latent Diffusion for Any-to-Any Generation\". Click to download the slides."
       link: https://drive.google.com/file/d/1gdQDKLkCYzEVZEFkLy8LrTxg-prkSpVw/view?usp=sharing
       time: Oct 2026
+    - title: "MorphGS was selected for a poster presentation at the MUSTCV Workshop at ECCV 2026."
+      time: Sep 2026
+    - title: "Our group gave oral presentations on NoiseTilt and DiverseVAR at the LoViF Workshop at ECCV 2026."
+      time: Sep 2026
     - title: "Four papers have been accepted to NeurIPS 2026."
       time: Sep 2026
     - title: "Serving as an International Program Committee member at Eurographics 2027."
@@ -18,6 +44,10 @@ news:
       time: Aug 2026
     - title: "Serving as an area chair at 3DV 2027."
       time: Aug 2026
+    - title: "Three of our papers were accepted to the Mech Interp, SPIGM, and CTB workshops at ICML 2026."
+      time: Jul 2026
+    - title: "Seungwoo and Kyeongmin have been selected as recipients of the Presidential Science Scholarship for Graduate Students!"
+      time: Jul 2026
     - title: "We are co-organizing \"BeNTo: Beyond Next-Token Prediction — Diffusion & Flow Models for Next-Generation Decoding\" at NeurIPS 2026. Click to check out the workshop webpage."
       time: Jul 2026
       link: https://bento-neurips.github.io/
@@ -32,6 +62,14 @@ news:
     - title: "I gave a talk at the SCALE Workshop at ICML 2026 titled \"Generative Modeling for Multimodal AI Agents: Reasoning, Action, and Simulation\". Click to download the slides."
       time: Jul 2026
       link: https://drive.google.com/file/d/1-4KPQBFMH-2P0WnK00lb7Nc5HSJcpwcl/view?usp=sharing
+    - title: "I will serve as Technical Communications Chair for SIGGRAPH Asia 2027."
+      time: Jun 2026
+    - title: "Kyeongmin gave a highlight talk on MatLat at the APPX Workshop at CVPR 2026. MatLat also had poster sessions at CVEU, 3DMV, and GCV."
+      time: Jun 2026
+      link: https://matlat-proj.github.io/
+    - title: "Token Warping was selected for a poster presentation at the 3D-LLM/VLA Workshop at CVPR 2026."
+      time: Jun 2026
+      link: https://token-warping-mllm.github.io/
     - title: "Serving as an Action Editor for TMLR."
       time: Jun 2026
     - title: "Three papers have been accepted to ECCV 2026."
@@ -39,6 +77,8 @@ news:
     - title: "I gave a talk at NVIDIA and Netflix titled \"Generative Modeling Beyond Scale: Efficiency, Guidance, and Multimodality\". Click to download the slides."
       link: https://drive.google.com/file/d/1rb22qjr01qkb-Ij0tHkAqLWqsX2qr7y8/view
       time: Jun 2026
+    - title: "I gave a guest lecture in KAIST’s Elements of AI course."
+      time: May 2026
     - title: "Serving as a program committee member at Pacific Graphics 2026."
       time: May 2026
     - title: "I gave a talk at Singapore Vision Day 2026. Click to download the slides."
@@ -46,6 +86,11 @@ news:
       link: https://drive.google.com/file/d/1ZkeN13w0e5FMTLTOwcDSLyAKkEBL6Q4C/view
     - title: "One paper has been accepted to ICML 2026."
       time: May 2026
+    - title: "Prin presented our work on clean-sample Markov chains for discrete diffusion at the Gen² Workshop at ICLR 2026 and won a Best Paper Award!"
+      time: Apr 2026
+      link: https://arxiv.org/abs/2602.09424
+    - title: "PairFlow, BézierFlow, Demystifying Transition Matching, and Clean-Sample Markov Chain were on the poster program at the ICLR 2026 DeLTa Workshop. Clean-Sample Markov Chain also appeared at ReALM-GEN."
+      time: Apr 2026
     - title: "I gave a talk as a colloquium speaker in the Software Graduate Program at KAIST on \"CS Education and AI Research in the Era of LLMs\"."
       time: Apr 2026
     - title: "Serving as an area chair at NeurIPS 2026."
@@ -54,6 +99,9 @@ news:
       time: Mar 2026
     - title: "I gave a presentation at the Ministry of Science and ICT expert roundtable on \"Talent Development in the Agentic AI Era\"."
       time: Mar 2026
+    - title: "Kyeongmin received the KAIST President’s Award at the 2026 commencement ceremony. Congratulations!"
+      time: Feb 2026
+      link: https://news.kaist.ac.kr/newsen/html/news/?mng_no=58350&mode=V
     - title: "Two papers have been accepted to CVPR 2026, including one highlight!"
       time: Feb 2026
     - title: "I gave a presentation at the \"Redesigning University Education in the AI Era\" workshop at KAIST."
@@ -67,6 +115,8 @@ news:
       time: Feb 2026
     - title: "Serving as a co-program chair for the Korean Computer Graphics Society (KCGS) Conference 2026."
       time: Feb 2026
+    - title: "Jisung won an Outstanding Master’s Thesis Award from the KAIST School of Computing."
+      time: Jan 2026
     - title: "Two papers have been accepted to ICLR 2026."
       time: Jan 2026
     - title: "One paper has been accepted to AISTATS 2026."
@@ -77,12 +127,20 @@ news:
       time: Dec 2025
     - title: "I’ve received the 2025 College of Engineering Technology Innovation Award at KAIST."
       time: Dec 2025
+    - title: "Our team presented APC at the Human to Robot Workshop at CoRL 2025."
+      time: Nov 2025
+      link: https://apc-vlm.github.io/
+    - title: "Yuseung won the Qualcomm Innovation Fellowship South Korea 2025 with APC (ICCV 2025 paper)!"
+      time: Nov 2025
+      link: https://www.qualcomm.com/research/university-relations/innovation-fellowship/2025-south-korea
     - title: "Serving as an area chair at ICML 2026."
       time: Nov 2025
     - title: "One paper has been accepted to 3DV 2026."
       time: Nov 2025
     - title: "One paper has been accepted to WACV 2026 (in the second round)."
       time: Nov 2025
+    - title: "APC was accepted to the SP4V and MMRAgI workshops at ICCV 2025."
+      time: Oct 2025
     - title: "Serving as a technical paper committee member at SIGGRAPH 2026."
       time: Oct 2025
     - title: "I gave a talk at the KAIST Metaverse Program Colloquium on \"The Present and Future of Content Generation\"."
@@ -101,6 +159,8 @@ news:
       link: https://drive.google.com/file/d/1zexSlwFvJiuDY2ye2e2lwAurSlGM2F1l/view?pli=1
     - title: "Serving as an area chair at ICLR 2026."
       time: Aug 2025
+    - title: "Jisung won the Outstanding Master’s Thesis Award at Korea Computer Graphics Society (KCGS 2025)."
+      time: Jul 2025
     - title: "I participated as a panelist at Intel AI Summit Seoul 2025 in \"Shaping a Responsible and Sustainable AI Ecosystem\"."
       time: Jul 2025
     - title: "I gave a tutorial at the SW StarLab Alumni-Student Collaboration Workshop on \"The Present and Future of Image and Video Generation Models\"."
@@ -118,6 +178,8 @@ news:
       time: May 2025
     - title: "I gave a talk as a colloquium speaker in the Software Graduate Program at KAIST on \"The Present and Future of Image and Video Generation Technologies\"."
       time: May 2025
+    - title: "StochSync was accepted to the DeLTa and FPI workshops at ICLR 2025."
+      time: Apr 2025
     - title: "I gave talks at HKUST (as a keynote at CVM 2025) and NTU (MMLab) titled \"Inference-Time Guided Generation with Diffusion and Flow Models\". Click to download the slides."
       time: Apr 2025
       link: https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0VmbUF5YWFXTWloSnVpTEtrY3pOUGRFQnVSQV84TTQyRVFjU0dBWENuc1NSbnc&cid=60562023B6640282&id=60562023B6640282%21sa6c980f932964928ba22ca91cccd3dd1&parId=60562023B6640282%212031&o=OneUp
@@ -127,6 +189,10 @@ news:
       time: Mar 2025
     - title: "Serving as a program committee member at Pacific Graphics 2025."
       time: Mar 2025
+    - title: "Jaihoon and Seungwoo received Outstanding Master’s Thesis Awards from the KAIST School of Computing."
+      time: Feb 2025
+    - title: "Seungwoo and Kyeongmin received the KAIST Global Leadership Award."
+      time: Feb 2025
     - title: "I gave a talk at the Asiagraphics Workshop on Intelligent Graphics titled \"Guidance in the Generative Process of Diffusion Models\". Click to download the slides."
       time: Feb 2025
       link: https://onedrive.live.com/?redeem=aHR0cHM6Ly8xZHJ2Lm1zL2IvYy82MDU2MjAyM2I2NjQwMjgyL0Vhd0Z1UDJrd0Y5RG5FOC1uS3ZzQjUwQm9XazlGVVRRanBKZC1QUWlOYW44bHc&cid=60562023B6640282&id=60562023B6640282%21sfdb805acc0a4435f9c4f3e9cabec079d&parId=60562023B6640282%212031&o=OneUp
@@ -140,6 +206,10 @@ news:
       time: Dec 2024
     - title: "Serving as an area chair at ICCV 2025."
       time: Dec 2024
+    - title: "Yuseung gave an oral presentation on ReGround at the ECCV 2024 Workshop on Unlearning and Model Editing."
+      time: Oct 2024
+    - title: "I joined the editorial board of Computers & Graphics as an associate editor."
+      time: Sep 2024
     - title: "Four papers have been accepted to NeurIPS 2024."
       time: Sep 2024
     - title: "I won the Asiagraphics Young Researcher Award in 2024!"
@@ -147,6 +217,8 @@ news:
       time: Sep 2024
     - title: "Serving as an area chair at ICLR 2025."
       time: Sep 2024
+    - title: "Juil's Posterior Distillation Sampling received the Best Paper Award at the 2024 Samsung Electronics DS-KAIST R&D Exchange Meeting."
+      time: Aug 2024
     - title: "I presented a tutorial on \"Diffusion Models for Visual Content Generation\" at SIGGRAPH 2024. Click here for more details."
       link: https://geometry.cs.ucl.ac.uk/courses/diffusion4ContentCreation_sigg24/
       time: Aug 2024
@@ -160,6 +232,9 @@ news:
       time: Jun 2024
     - title: "Serving as an International Program Committee member at Eurographics 2025."
       time: Jun 2024
+    - title: "KAIST selected SyncDiffusion as one of its Research Highlights of 2023."
+      time: May 2024
+      link: https://news.kaist.ac.kr/_prog/download/?file_id=560a42yvu3w1pl4tde59nk058xj93b#page=44
     - title: "I gave talks at TUM, ETH, and École Polytechnique on \"Visual Content Generation with Image Diffusion Models\". Click here to download the slides."
       link: https://onedrive.live.com/?authkey=%21AOnPCAWYCSEMQSw&id=60562023B6640282%215513&cid=60562023B6640282&parId=root&parQt=sharedby&o=OneUp
       time: Apr 2024
@@ -168,12 +243,17 @@ news:
       time: Apr 2024
     - title: "Serving as a technical paper committee member at SIGGRAPH Asia 2024."
       time: Mar 2024
+    - title: "Kunho won an Outstanding Master’s Thesis Award from the KAIST School of Computing."
+      time: Feb 2024
     - title: "Three papers have been accepted at CVPR 2024."
       time: Feb 2024
     - title: "I gave a talk at the KAIST AI-X Workshop on \"3D Generation and Manipulation via 2D Priors Distillation\"."
       time: Jan 2024
     - title: "I gave a talk at POSTECH."
       time: Jan 2024
+    - title: "Yuseung gave a spotlight talk on SyncDiffusion at the NeurIPS 2023 Workshop on Machine Learning for Creativity and Design and also presented it at the Workshop on Diffusion Models."
+      time: Dec 2023
+      link: https://syncdiffusion.github.io/
     - title: "I gave a talk at NVIDIA Toronto AI Lab with the title: \"Moving Beyond 3D Generation to Editing with Image Diffusion Priors\". Click here to download the slides."
       time: Dec 2023
       link: https://kaistackr-my.sharepoint.com/:b:/g/personal/mhsung_kaist_ac_kr/EY5JBy6P7D1DlipHY7chcmwBOEFaUNdLvrou5MpQMgVv3w?e=SLcCde
@@ -225,6 +305,9 @@ news:
     - title: Juil Koo passed his M.S. thesis defense. Congrats!
       time: Dec 2022
       link: https://63days.github.io/
+    - title: "Juil received the Qualcomm Innovation Fellowship Korea (QIFK) 2022 for his PartGlot paper."
+      time: Nov 2022
+      link: https://www.qualcomm.com/research/university-relations/innovation-fellowship/2022-south-korea/
     - title: "I gave a talk at the KAIST School of Computing Career Concert titled \"Keep your eyes on the stars, and your feet on the ground\"."
       time: Nov 2022
     - title: "Hosted KAIST Geometric and Visual Computing Workshop (GVC Workshop). Click this for more details."
@@ -257,6 +340,8 @@ news:
     - title: "I wrote a blog post about 'How do I structure a paper?' at SIGGRAPH Research Career Development Committee (RCDC) webpage. Click to check it out."
       time: Aug 2022
       link: https://research.siggraph.org/blog/guides/how-do-i-structure-a-paper/
+    - title: "Juil won the Outstanding Master’s Thesis Award at Korea Computer Graphics Society (KCGS 2022)."
+      time: Jul 2022
     - title: "Presented a keynote talk at the ICME Workshop on 3D Multimedia Analytics, Search and Generation."
       time: Jul 2022
       link: https://3dmm-icme2022.github.io/

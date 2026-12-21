@@ -1,0 +1,9 @@
+key: munite
+title: "MUNITE: Unified Multimodal Latent Inference for Any-to-Any Multimodal Generation"
+authors:
+    - name: Kyeongmin Yeo
+      link: https://32v.github.io/
+    - name: Minhyuk Sung
+venue: ICLR 2027
+project: https://munite-proj.github.io/
+arXiv: https://arxiv.org/abs/2610.09866

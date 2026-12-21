@@ -1,0 +1,14 @@
+key: sdmd
+title: "sDMD: Sinkhorn Distribution Matching Distillation"
+authors:
+    - name: Jaihoon Kim
+      link: https://jh27kim.github.io/
+    - name: Lingxiao Li
+    - name: Soshi Shimada
+    - name: Roshni Cooper
+    - name: Minhyuk Sung*
+    - name: Yiwei Zhao*
+authors_note: co-corresponding authors
+venue: ICLR 2027
+project: https://sinkhorn-dmd.github.io/
+arXiv: https://arxiv.org/abs/2610.39889
